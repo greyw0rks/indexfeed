@@ -1,107 +1,107 @@
 {
-  "epoch": 13,
+  "epoch": 14,
   "basket": [
     {
       "symbol": "BTC",
-      "units": 3.906206360350818,
-      "lastPrice": 64000.715
+      "units": 4.107571379527027,
+      "lastPrice": 60863.215
     },
     {
       "symbol": "ETH",
-      "units": 138.1081939591476,
-      "lastPrice": 1810.175
+      "units": 146.45308069450496,
+      "lastPrice": 1707.0313496613269
     },
     {
       "symbol": "BNB",
-      "units": 209.92975085795646,
-      "lastPrice": 592.914
+      "units": 223.48403558549248,
+      "lastPrice": 552.14
     },
     {
       "symbol": "XRP",
-      "units": 101206.72350828431,
-      "lastPrice": 0.9918374999999999
+      "units": 107942.81098453603,
+      "lastPrice": 0.9525864153963344
     },
     {
       "symbol": "SOL",
-      "units": 944.1437297691922,
-      "lastPrice": 74.967
+      "units": 1005.8133077503197,
+      "lastPrice": 70.99269242353907
     },
     {
       "symbol": "TRX",
-      "units": 151742.7419581638,
-      "lastPrice": 0.3127399653672225
+      "units": 161485.1946413556,
+      "lastPrice": 0.3035564505427904
     },
     {
       "symbol": "HYPE",
-      "units": 379.79838021136686,
-      "lastPrice": 68.8225
+      "units": 403.6765723265739,
+      "lastPrice": 61.2885
     },
     {
       "symbol": "ZEC",
-      "units": 26.637564966177916,
-      "lastPrice": 957.1270431933397
-    },
-    {
-      "symbol": "DOGE",
-      "units": 261773.30977550813,
-      "lastPrice": 0.0597715
+      "units": 28.401891934964457,
+      "lastPrice": 730.69
     },
     {
       "symbol": "XMR",
-      "units": 30.086200436142715,
-      "lastPrice": 501.9316155117139
+      "units": 32.00799286428967,
+      "lastPrice": 497.38180604028736
+    },
+    {
+      "symbol": "DOGE",
+      "units": 279021.08432426513,
+      "lastPrice": 0.056873999999999994
     },
     {
       "symbol": "WBT",
-      "units": 189.4234148826497,
-      "lastPrice": 62.01298229756368
+      "units": 201.51426073538926,
+      "lastPrice": 61.564975976855
     },
     {
       "symbol": "LINK",
-      "units": 1223.531141549256,
-      "lastPrice": 9.22315
+      "units": 1302.9782822184145,
+      "lastPrice": 9.24578506107415
     },
     {
       "symbol": "ADA",
-      "units": 61061.09266097814,
-      "lastPrice": 0.15452
+      "units": 65044.900180902485,
+      "lastPrice": 0.1493631477645791
     },
     {
       "symbol": "XLM",
-      "units": 56506.56095368794,
-      "lastPrice": 0.1390745
-    },
-    {
-      "symbol": "NEAR",
-      "units": 2093.8747002253203,
-      "lastPrice": 3.417586018074039
+      "units": 60315.69173830356,
+      "lastPrice": 0.1274697631948018
     },
     {
       "symbol": "BCH",
-      "units": 32.04293967070536,
-      "lastPrice": 210.22
+      "units": 34.15686111259431,
+      "lastPrice": 207.17
+    },
+    {
+      "symbol": "NEAR",
+      "units": 2234.1692087966235,
+      "lastPrice": 3.100995
     },
     {
       "symbol": "LTC",
-      "units": 122.38439946737545,
-      "lastPrice": 44.631
-    },
-    {
-      "symbol": "UNI",
-      "units": 969.2330663555605,
-      "lastPrice": 5.227665
+      "units": 130.34533823832885,
+      "lastPrice": 43.63445101324278
     },
     {
       "symbol": "AVAX",
-      "units": 694.3952526028858,
-      "lastPrice": 7.125011616723846
+      "units": 738.4203816393721,
+      "lastPrice": 6.660883316729679
+    },
+    {
+      "symbol": "UNI",
+      "units": 1032.8710516097426,
+      "lastPrice": 4.738125
     },
     {
       "symbol": "SUI",
-      "units": 6604.456069299596,
-      "lastPrice": 0.7324650321490916
+      "units": 7033.8711573447645,
+      "lastPrice": 0.6697679999999999
     }
   ],
-  "divisor": 1254.8006481675454,
+  "divisor": 1330.7723778617233,
   "methodologyHash": "65a4bcc8943d031912939bf88aa46a323e9c8c3427c6811ce65e415d8162b901"
 }
